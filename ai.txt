@@ -1,0 +1,108 @@
+
+
+Context:
+I have already completed the frontend of an Event Management website using the "Eventsy" (https://kits.roxthemes.com/eventsy/template-kit/home/) template.
+
+Goal:  
+Build a complete backend system AND an admin dashboard that visually matches the Eventsy (https://kits.roxthemes.com/eventsy/template-kit/home/) frontend design.
+
+Tech Stack Requirements:
+- Backend: Node.js + Express.js
+- Database: MongoDB (Mongoose)
+- Authentication: JWT (Admin & Users)
+- File Uploads: Multer (for event images, speaker images)
+- API Style: RESTful APIs  
+- Admin Dashboard: React +  CSS 
+- UI Theme: Must visually match the Eventsy template (https://kits.roxthemes.com/eventsy/template-kit/home/) (colors, typography, spacing, cards, buttons)
+
+Functional Requirements:
+
+1. Authentication & Roles
+- User registration & login
+- Admin login
+- Role-based access control (Admin / User)
+- Secure password hashing
+
+2. Event Management (Admin)
+- Create, update, delete events
+- Event fields:
+  - Title
+  - Description (rich text)
+  - Date & time
+  - Location
+  - Category
+  - Ticket price
+  - Available seats
+  - Banner image
+  - Status (upcoming / ongoing / completed)
+- Event listing with search, filter, pagination
+
+3. Ticket Booking (User)
+- Book tickets for events
+- Seat availability check
+- Store booking details
+- View booking history
+
+4. Speakers Management (Admin)
+- Add/update/delete speakers
+- Assign speakers to events
+- Speaker profile image, bio, social links
+
+5. Schedule Management (Admin)
+- Event-wise schedules
+- Time slots
+- Speaker mapping
+
+6. Dashboard Analytics (Admin)
+- Total events
+- Total users
+- Total bookings
+- Revenue overview
+- Upcoming events list
+- Charts (bookings per event, monthly revenue)
+
+7. Newsletter & Contact
+- Store newsletter subscriptions
+- Store contact form submissions
+- Admin can view/export them
+
+Admin Dashboard UI Requirements:
+- Layout inspired by Eventsy design (https://kits.roxthemes.com/eventsy/template-kit/home/)
+
+- Use same:
+  - Color palette
+  - Font family
+  - Button styles
+  - Card styles
+- Sidebar navigation with icons
+- Responsive design
+- Pages:
+  - Dashboard overview
+  - Events management
+  - Speakers management
+  - Schedule management
+  - Users management
+  - Bookings management
+  - Newsletter subscribers
+  - Contact messages
+  - Settings
+
+Technical Expectations:
+- Clean folder structure
+- Environment variables
+- Reusable components
+- Proper error handling
+- API documentation (Postman)
+
+
+Deliverables:
+1. Backend folder structure
+2. Database schema/models
+3. API routes & controllers
+4. Authentication middleware
+5. Admin dashboard UI components
+6. Sample API requests
+7. Instructions to run the project locally
+
+
+

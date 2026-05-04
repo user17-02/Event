@@ -1,0 +1,57 @@
+/* Contact Page Specific Styles */
+
+.contact-info-grid-section {
+  padding: 120px 0;
+  background-color: var(--bg-color);
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.info-card-v2 {
+  background-color: #0B011E;
+  border: 1px solid rgba(140, 10, 247, 0.15);
+  border-radius: 30px;
+  padding: 60px 40px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.info-card-v2:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-purple);
+  box-shadow: 0 20px 40px rgba(140, 10, 247, 0.2);
+}
+
+.purple-circle-icon-large {
+  width: 90px;
+  height: 90px;
+  background-color: var(--primary-purple);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 30px;
+  box-shadow: 0 10px 25px rgba(140, 10, 247, 0.4);
+}
+
+.info-card-v2 h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.info-card-v2 p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

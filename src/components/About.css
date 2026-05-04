@@ -1,0 +1,310 @@
+/* About Page Specific Styles */
+
+.about-page-container {
+    background-color: var(--bg-color);
+    color: var(--pure-white);
+}
+
+/* About Hero Section */
+.about-hero {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    padding-top: 100px; /* Offset for header */
+}
+
+.about-hero-content h1 {
+    font-size: 84px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.breadcrumb span {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.breadcrumb span:hover {
+    color: var(--primary-purple);
+}
+
+.breadcrumb .separator {
+    color: rgba(255, 255, 255, 0.5);
+    cursor: default;
+}
+
+.breadcrumb .current {
+    color: var(--primary-purple);
+    cursor: default;
+}
+
+/* Mission & Vision Section */
+.about-mission {
+    padding: 120px 0;
+}
+
+/* Reuse existing About section styles from Home.css */
+/* (These are already in global scope or will be included in the about component) */
+
+/* Specific overrides for About page sections if needed */
+
+.about-page-container .pixel-team {
+    margin-top: 0;
+}
+
+.about-page-container .pixel-stats {
+    padding-bottom: 120px;
+}
+
+.about-page-container .pixel-sponsors {
+    padding-bottom: 120px;
+}
+
+/* Ensure header links are active on the about page */
+.about-page-container .nav-item.active {
+    color: var(--primary-purple);
+}
+
+/* Responsive fixes for about hero */
+@media (max-width: 768px) {
+    .about-hero {
+        height: 400px;
+    }
+    .about-hero-content h1 {
+        font-size: 54px;
+    }
+}
+
+/* Team Section Styles (from Home.css) */
+.pixel-team { padding: 120px 0; background-size: cover; background-position: center; position: relative; }
+.team-header-split { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 80px; }
+.team-main-title { font-size: 64px; line-height: 1.1; margin-top: 20px; }
+.team-v2-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 80px 40px; margin-top: 40px; }
+.team-v2-card { background-color: #0B011E; border: 1px solid rgba(140, 10, 247, 0.15); border-radius: 30px; padding: 50px 50px 50px 240px; position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 380px; }
+.team-img-v2-container { position: absolute; top: 50%; left: -40px; transform: translateY(-50%); width: 260px; height: 260px; display: flex; align-items: center; justify-content: center; }
+.team-purple-circle { position: absolute; width: 100%; height: 100%; background-color: var(--primary-purple); border-radius: 50%; z-index: 1; }
+.team-v2-avatar { position: relative; z-index: 2; width: 110%; height: auto; max-height: 130%; object-fit: contain; margin-top: -40px; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5)); }
+.team-v2-info h3 { font-size: 28px; color: #A855F7; margin-bottom: 10px; font-family: 'Montserrat', sans-serif; font-weight: 700; }
+.team-v2-role { font-size: 18px; font-weight: 600; color: #FFFFFF; margin-bottom: 20px; font-family: 'Montserrat', sans-serif; }
+.team-v2-desc { font-size: 17px; line-height: 1.6; color: #FFFFFF; opacity: 0.85; margin-bottom: 30px; font-family: 'Poppins', sans-serif; }
+.team-v2-socials { display: flex; gap: 20px; color: #A855F7; }
+
+/* About Visual Collage Styles (from Home.css) */
+.about-visuals { position: relative; width: 550px; height: 550px; }
+.circle-img-group { position: relative; width: 100%; height: 100%; }
+.circle-img { position: absolute; border-radius: 50%; overflow: hidden; border: 4px solid var(--pure-white); }
+.large-circle { width: 380px; height: 380px; left: 0; bottom: 0; z-index: 2; }
+.top-right-circle { width: 260px; height: 260px; right: 0; top: 0; z-index: 1; }
+.bottom-right-circle { width: 240px; height: 240px; right: 20px; bottom: 20px; z-index: 3; }
+.circle-img img { width: 100%; height: 100%; object-fit: cover; }
+
+/* About Feature Card Styles (from Home.css) */
+.about-cards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-bottom: 45px; }
+.about-feat-card { background: linear-gradient(145deg, #11102E 0%, #03071C 100%); padding: 35px; border-radius: 20px; border: 1px solid rgba(140, 10, 247, 0.15); transition: transform 0.3s; }
+.about-feat-card:hover { transform: translateY(-5px); border-color: var(--primary-purple); }
+.feat-icon-ring { width: 60px; height: 60px; border: 2px solid var(--primary-purple); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+
+/* Sponsors Animation Styles (from Home.css) */
+.pixel-sponsors { padding: 120px 0; background-size: cover; background-position: center; position: relative; text-align: center; }
+.sponsors-title { font-size: 64px; font-weight: 700; margin-bottom: 60px; color: #FFFFFF; }
+.sponsors-logos-rows { display: flex; flex-direction: column; gap: 50px; margin-bottom: 70px; overflow: hidden; position: relative; width: 100%; }
+.sponsors-row { display: flex; align-items: center; gap: 60px; width: max-content; }
+.scroll-left { animation: scrollLeft 30s linear infinite; }
+@keyframes scrollLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.sponsors-row img { max-height: 45px; width: auto; opacity: 0.8; filter: brightness(0) invert(1); transition: all 0.3s; flex-shrink: 0; }
+.sponsors-row img:hover { opacity: 1; transform: scale(1.1); }
+.sponsor-cta-wrap { display: flex; justify-content: center; }
+
+@media (max-width: 992px) {
+  .team-v2-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-v2-card { padding: 40px 40px 40px 180px; }
+  .team-img-v2-container { width: 200px; height: 200px; left: -20px; }
+}
+
+@media (max-width: 768px) {
+  .team-v2-card { padding: 220px 30px 40px; text-align: center; }
+  .team-img-v2-container { top: 120px; left: 50%; transform: translate(-50%, -50%); }
+  .about-layout { flex-direction: column; text-align: center; }
+  .about-visuals { width: 300px; height: 300px; margin: 40px auto; }
+  .large-circle { width: 220px; height: 220px; }
+  .top-right-circle { width: 140px; height: 140px; }
+  .bottom-right-circle { width: 130px; height: 130px; }
+}
+
+/* Pixel Perfect Services Section (UI Clone) */
+.pixel-services-about {
+  padding: 120px 0;
+  background-color: var(--bg-color);
+}
+
+.pixel-services-about .services-header-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 60px;
+}
+
+.pixel-services-about .serv-main-title {
+  font-size: 72px;
+  line-height: 1.1;
+  margin-top: 20px;
+}
+
+.pixel-services-about .view-all-pill-new {
+  background-color: var(--primary-purple);
+  color: white;
+  border: none;
+  padding: 10px 10px 10px 35px;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pixel-services-about .view-all-pill-new .white-arrow-circle-small {
+  width: 44px;
+  height: 44px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.services-v3-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.service-v3-card {
+  height: 500px;
+  border-radius: 30px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s ease;
+}
+
+.service-v3-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(to top, rgba(3, 7, 28, 0.9) 0%, rgba(3, 7, 28, 0.4) 100%);
+  z-index: 1;
+}
+
+.serv-v3-overlay-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.serv-v3-icon-circle {
+  width: 80px;
+  height: 80px;
+  background-color: var(--primary-purple);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 30px;
+  box-shadow: 0 0 30px rgba(140, 10, 247, 0.4);
+}
+
+.serv-v3-title {
+  font-size: 32px;
+  color: white;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.serv-v3-desc {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+  max-width: 280px;
+  line-height: 1.5;
+}
+
+.serv-v3-btn {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 15px 40px;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.serv-v3-btn.active {
+  background-color: var(--primary-purple);
+  border-color: var(--primary-purple);
+}
+
+.serv-v3-btn:hover {
+  border-color: var(--primary-purple);
+  box-shadow: 0 10px 30px rgba(140, 10, 247, 0.3);
+}
+
+@media (max-width: 992px) {
+  .services-v3-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .services-v3-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 992px) {
+  .team-header-split {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+  }
+}

@@ -1,0 +1,624 @@
+.events-page-container {
+    background-color: var(--bg-color);
+    color: var(--pure-white);
+}
+
+/* Events Hero */
+.events-hero {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    padding-top: 100px;
+}
+
+.events-hero-content h1 {
+    font-size: 82px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Events List Section V3 */
+.events-list-section-v3 {
+    padding: 120px 0;
+    background-color: var(--bg-color);
+}
+
+.events-section-header-v3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 60px;
+}
+
+.events-badge-v3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.events-main-title-v3 {
+    font-size: 72px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.see-more-top-btn-v3 {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.events-pill-list-v3 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.event-pill-row-v3 {
+    background: #0B011E;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: grid;
+    grid-template-columns: 120px 180px 1fr 220px 180px;
+    align-items: center;
+    gap: 40px;
+    transition: all 0.3s ease;
+}
+
+.event-pill-row-v3:hover {
+    border-color: var(--primary-purple);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.event-date-pill-v3 {
+    background: #140321;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    width: 110px;
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.date-val-v3 {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--primary-purple);
+    line-height: 1;
+}
+
+.date-lab-v3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.event-img-pill-v3 {
+    width: 180px;
+    height: 110px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.event-img-pill-v3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.event-title-pill-v3 {
+    font-size: 24px;
+    color: var(--primary-purple);
+    margin-bottom: 10px;
+}
+
+.event-desc-pill-v3 {
+    font-size: 16px;
+    color: var(--subtext-gray);
+    margin: 0;
+    max-width: 450px;
+}
+
+.meta-loc-v3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.meta-time-v3 {
+    font-size: 15px;
+    color: var(--subtext-gray);
+    margin-left: 28px;
+}
+
+.pill-ticket-btn-v3 {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 12px 12px 12px 35px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    width: fit-content;
+    margin-left: auto;
+}
+
+.arrow-white-circle-v3 {
+    width: 32px;
+    height: 32px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.events-load-more-v3 {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.big-purple-see-more-v3 {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    width: 100%;
+    max-width: 550px;
+    padding: 20px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.big-purple-see-more-v3:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(140, 10, 247, 0.4);
+}
+
+/* Upcoming Banner */
+.upcoming-event-banner {
+    padding-bottom: 120px;
+}
+
+.upcoming-banner-pill {
+    background-size: cover;
+    background-position: center;
+    border-radius: 40px;
+    padding: 80px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner-left {
+    max-width: 650px;
+}
+
+.banner-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.banner-left h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.1;
+}
+
+.banner-left p {
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.banner-details-btn {
+    background: white;
+    color: var(--primary-purple);
+    border: none;
+    padding: 12px 12px 12px 35px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.banner-details-btn:hover {
+    transform: scale(1.05);
+}
+
+.white-circle-small {
+    width: 44px;
+    height: 44px;
+    background: #f0f0f0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .event-pill-row-v3 {
+        grid-template-columns: 120px 180px 1fr 180px;
+        gap: 20px;
+    }
+    .event-meta-pill-v3 { display: none; } /* Hide meta on smaller desktop to save space */
+    .upcoming-banner-pill {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 40px;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .event-pill-row-v3 {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .event-date-pill-v3, .event-img-pill-v3, .pill-ticket-btn-v3 {
+        margin: 0 auto;
+    }
+    .event-title-pill-v3 { font-size: 28px; }
+    .event-desc-pill-v3 { max-width: 100%; }
+    .events-main-title-v3 { font-size: 54px; }
+    .header-right-v3 { display: none; }
+}
+
+@media (max-width: 768px) {
+    .events-hero-content h1 {
+        font-size: 54px;
+    }
+    .banner-left h2 {
+        font-size: 32px;
+    }
+    .big-purple-see-more-v3 { font-size: 16px; padding: 15px; }
+}
+
+/* FAQ Section V3 */
+.pixel-faq-v3 {
+    padding: 120px 0;
+    background-color: var(--bg-color);
+}
+
+.faq-header-split-v3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 60px;
+}
+
+.faq-title-v3 {
+    font-size: 82px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin: 0;
+}
+
+.see-more-btn-v3 {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.faq-content-layout-v3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.faq-visual-collage-v3 {
+    display: flex;
+    gap: 20px;
+}
+
+.collage-column-v3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+.collage-img-v3 {
+    width: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.small-v3 { height: 250px; }
+.large-v3 { height: 380px; }
+
+.faq-accordion-v3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq-pill-v3 {
+    background: #11102E;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 100px;
+    padding: 25px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.faq-pill-v3:hover {
+    border-color: var(--primary-purple);
+}
+
+.faq-pill-v3 span {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+
+.purple-icon-v3 {
+    color: var(--primary-purple);
+}
+
+/* Contact Section V3 */
+.pixel-contact-booking-v3 {
+    padding: 120px 0;
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-booking-layout-v3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.expert-badge-v3 {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.cb-title-v3 {
+    font-size: 82px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.purple-title-text-v3 {
+    display: block;
+    color: var(--primary-purple);
+}
+
+.cb-description-v3 {
+    font-size: 17px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 50px;
+    max-width: 600px;
+}
+
+.contact-us-btn-pill-v3 {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 10px 10px 10px 35px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: fit-content;
+    cursor: pointer;
+    margin-bottom: 80px;
+}
+
+.white-arrow-circle-small-v3 {
+    width: 44px;
+    height: 44px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.google-map-embed-v3 {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.form-container-glass-v3 {
+    background: rgba(14, 11, 35, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 60px;
+    border-radius: 40px;
+}
+
+.form-header-v3 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.purple-span-v3 { color: var(--primary-purple); }
+
+.form-subtext-v3 {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 50px;
+}
+
+.booking-ui-form-v3 {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-row-2-v3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.booking-ui-form-v3 input,
+.booking-ui-form-v3 select,
+.booking-ui-form-v3 textarea {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 30px;
+    border-radius: 100px;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.booking-ui-form-v3 textarea { border-radius: 30px; }
+
+.booking-ui-form-v3 input:focus, .booking-ui-form-v3 select:focus, .booking-ui-form-v3 textarea:focus {
+    border-color: var(--primary-purple);
+    outline: none;
+    background: rgba(140, 10, 247, 0.05);
+}
+
+.send-msg-btn-v3 {
+    background: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Newsletter Section V3 */
+.pixel-newsletter-v3 {
+    padding: 80px 0 120px;
+}
+
+.newsletter-pill-box-v3 {
+    background: #0B011E;
+    border: 1px solid rgba(140, 10, 247, 0.1);
+    border-radius: 100px;
+    padding: 60px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.newsletter-text-v3 h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.newsletter-text-v3 p {
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 550px;
+}
+
+.input-wrap-v3 {
+    position: relative;
+    width: 500px;
+}
+
+.input-wrap-v3 input {
+    width: 100%;
+    background: white;
+    border: none;
+    padding: 22px 35px;
+    border-radius: 100px;
+    color: #333;
+    font-size: 16px;
+}
+
+.send-icon-btn-v3 {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55px;
+    height: 55px;
+    background: #0B011E;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+@media (max-width: 992px) {
+    .faq-content-layout-v3, .contact-booking-layout-v3 { grid-template-columns: 1fr; gap: 60px; }
+    .faq-title-v3, .cb-title-v3 { font-size: 54px; }
+    .newsletter-pill-box-v3 { flex-direction: column; border-radius: 40px; padding: 60px 40px; text-align: center; gap: 40px; }
+    .input-wrap-v3 { width: 100%; }
+}

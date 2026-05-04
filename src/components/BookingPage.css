@@ -1,0 +1,106 @@
+.booking-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  padding: 40px 20px;
+}
+
+.booking-card {
+  background-color: var(--card-bg);
+  border-radius: 30px;
+  overflow: hidden;
+  max-width: 600px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  padding: 30px;
+}
+
+.booking-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+.booking-card h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.event-meta {
+  color: var(--primary-purple);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-size: 18px;
+  color: var(--pure-white);
+  margin-bottom: 25px;
+}
+
+.ticket-selector {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.ticket-selector input {
+  width: 80px;
+  background: #03071C;
+  border: 1px solid var(--primary-purple);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.available {
+  color: var(--subtext-gray);
+  font-size: 14px;
+}
+
+.total {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  margin-bottom: 30px;
+}
+
+.total h3 {
+  color: var(--primary-purple);
+  font-size: 24px;
+}
+
+.confirm-btn {
+  width: 100%;
+  background-color: var(--primary-purple);
+  color: white;
+  border: none;
+  padding: 18px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.confirm-btn:hover {
+  box-shadow: 0 15px 30px rgba(140, 10, 247, 0.4);
+  transform: translateY(-3px);
+}
+
+.loading {
+  color: white;
+  text-align: center;
+  padding: 50px;
+  font-size: 24px;
+}
